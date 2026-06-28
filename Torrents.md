@@ -1,6 +1,6 @@
 # Torrents
 
-[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference)
+[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference) · [Repository Docs](Repository-Docs)
 
 ![Torrents](https://img.shields.io/badge/Torrents-a6e3a1?style=flat-square&labelColor=313244) ![Paste](https://img.shields.io/badge/Paste-94e2d5?style=flat-square&labelColor=313244) ![Queue](https://img.shields.io/badge/Queue-f9e2af?style=flat-square&labelColor=313244) ![Remove](https://img.shields.io/badge/Remove-f38ba8?style=flat-square&labelColor=313244)
 

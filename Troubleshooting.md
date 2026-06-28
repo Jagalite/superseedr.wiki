@@ -1,10 +1,12 @@
 # Troubleshooting
 
-[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference)
+[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference) · [Repository Docs](Repository-Docs)
 
 ![Warning](https://img.shields.io/badge/Warning-f9e2af?style=flat-square&labelColor=313244) ![Error](https://img.shields.io/badge/Error-f38ba8?style=flat-square&labelColor=313244) ![Info](https://img.shields.io/badge/Info-89b4fa?style=flat-square&labelColor=313244) ![Success](https://img.shields.io/badge/Success-a6e3a1?style=flat-square&labelColor=313244)
 
 ## First Checks
+
+Deep reference: [FAQ](https://github.com/Jagalite/superseedr/blob/main/docs/FAQ.md), [Configuration and Backup Files](https://github.com/Jagalite/superseedr/blob/main/docs/configuration-and-backups.md), and [Tuning Design Notes](https://github.com/Jagalite/superseedr/blob/main/docs/tuning.md).
 
 ```bash
 superseedr show-configs

@@ -1,10 +1,12 @@
 # Shared Config
 
-[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference)
+[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference) · [Repository Docs](Repository-Docs)
 
 ![Paths](https://img.shields.io/badge/Paths-89b4fa?style=flat-square&labelColor=313244) ![Cluster](https://img.shields.io/badge/Cluster-cba6f7?style=flat-square&labelColor=313244) ![Leader](https://img.shields.io/badge/Leader-a6e3a1?style=flat-square&labelColor=313244) ![Follower](https://img.shields.io/badge/Follower-74c7ec?style=flat-square&labelColor=313244)
 
 Shared config mode lets multiple Superseedr nodes point at the same mounted shared root. One node is leader, consumes shared inbox requests, and writes cluster-wide desired state. Other nodes follow the shared desired state while continuing to seed.
+
+Deep reference: [Shared Config Cluster Mode](https://github.com/Jagalite/superseedr/blob/main/docs/shared-config.md) and [Configuration and Backup Files](https://github.com/Jagalite/superseedr/blob/main/docs/configuration-and-backups.md).
 
 ## When To Use It
 

@@ -1,10 +1,12 @@
 # Automation and CLI
 
-[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference)
+[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference) · [Repository Docs](Repository-Docs)
 
 ![CLI](https://img.shields.io/badge/CLI-89b4fa?style=flat-square&labelColor=313244) ![JSON](https://img.shields.io/badge/JSON-74c7ec?style=flat-square&labelColor=313244) ![Journal](https://img.shields.io/badge/Journal-fab387?style=flat-square&labelColor=313244) ![RSS](https://img.shields.io/badge/RSS-b4befe?style=flat-square&labelColor=313244)
 
 Superseedr's automation model is local and file-oriented. Commands write control requests for a running client, route through the shared inbox in shared mode, or apply supported offline mutations directly.
+
+Deep reference: [CLI Guide](https://github.com/Jagalite/superseedr/blob/main/docs/cli.md), [Configuration and Backup Files](https://github.com/Jagalite/superseedr/blob/main/docs/configuration-and-backups.md), and [Synthetic Benchmark and Load Testing](https://github.com/Jagalite/superseedr/blob/main/docs/synthetic-benchmark.md).
 
 ## Quick Commands
 

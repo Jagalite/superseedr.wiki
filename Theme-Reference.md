@@ -1,6 +1,6 @@
 # Theme Reference
 
-[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference)
+[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference) · [Repository Docs](Repository-Docs)
 
 ![Catppuccin Mocha](https://img.shields.io/badge/Catppuccin%20Mocha-cba6f7?style=flat-square&labelColor=313244) ![Border](https://img.shields.io/badge/Border-6c7086?style=flat-square&labelColor=313244) ![Surface](https://img.shields.io/badge/Surface-313244?style=flat-square&labelColor=313244) ![Text](https://img.shields.io/badge/Text-cdd6f4?style=flat-square&labelColor=313244)
 

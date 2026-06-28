@@ -6,7 +6,7 @@
 
 # Superseedr Wiki
 
-[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference)
+[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference) · [Repository Docs](Repository-Docs)
 
 ![General](https://img.shields.io/badge/General-cba6f7?style=flat-square&labelColor=313244) ![Torrents](https://img.shields.io/badge/Torrents-a6e3a1?style=flat-square&labelColor=313244) ![Graphs](https://img.shields.io/badge/Graphs-94e2d5?style=flat-square&labelColor=313244) ![Legends](https://img.shields.io/badge/Legends-fab387?style=flat-square&labelColor=313244) ![Screens](https://img.shields.io/badge/Screens-74c7ec?style=flat-square&labelColor=313244) ![Paths](https://img.shields.io/badge/Paths-89b4fa?style=flat-square&labelColor=313244) ![Build](https://img.shields.io/badge/Build-f9e2af?style=flat-square&labelColor=313244)
 
@@ -36,6 +36,7 @@ This wiki mirrors the in-app help menu: same sections, same action colors, and t
 | Use one shared catalog across hosts | [Shared Config](Shared-Config) | `set-shared-config`, `status` |
 | Diagnose speed, paths, Docker, or privacy | [Troubleshooting](Troubleshooting) | `show-configs`, `journal` |
 | Match the TUI help/menu palette | [Theme Reference](Theme-Reference) | `<` / `>` in the TUI |
+| Jump into deeper repo docs | [Repository Docs](Repository-Docs) | architecture, CLI, config, fuzzing, benchmarks |
 
 ## Install
 
@@ -64,6 +65,10 @@ superseedr
 | Docker + VPN | Route traffic through Gluetun with dynamic forwarded-port reloads. |
 | Shared cluster | Point every host at the same shared root; one leader consumes shared commands while followers keep seeding. |
 | Private builds | Build with public discovery disabled by omitting default DHT/PEX features. |
+
+## Deeper Repository Docs
+
+The wiki keeps the TUI-style manual concise. For deeper reference material, see [Repository Docs](Repository-Docs), which links the relevant files from the main repository and separates current docs from planning/history docs.
 
 ## Visual Language
 

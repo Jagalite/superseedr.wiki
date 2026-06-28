@@ -7,6 +7,15 @@
 - [Shared Config](Shared-Config)
 - [Troubleshooting](Troubleshooting)
 - [Theme Reference](Theme-Reference)
+- [Repository Docs](Repository-Docs)
+
+## Repo Docs
+
+- [FAQ](https://github.com/Jagalite/superseedr/blob/main/docs/FAQ.md)
+- [CLI Guide](https://github.com/Jagalite/superseedr/blob/main/docs/cli.md)
+- [Shared Config](https://github.com/Jagalite/superseedr/blob/main/docs/shared-config.md)
+- [Architecture](https://github.com/Jagalite/superseedr/blob/main/docs/architecture.md)
+- [Changelog](https://github.com/Jagalite/superseedr/blob/main/docs/CHANGELOG.md)
 
 ## TUI Help Sections
 

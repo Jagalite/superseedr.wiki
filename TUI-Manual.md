@@ -1,6 +1,6 @@
 # TUI Manual
 
-[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference)
+[Home](Home) · [TUI Manual](TUI-Manual) · [Torrents](Torrents) · [Automation & CLI](Automation-and-CLI) · [Shared Config](Shared-Config) · [Troubleshooting](Troubleshooting) · [Theme Reference](Theme-Reference) · [Repository Docs](Repository-Docs)
 
 ![General](https://img.shields.io/badge/General-cba6f7?style=flat-square&labelColor=313244) ![Search](https://img.shields.io/badge/Search-74c7ec?style=flat-square&labelColor=313244) ![Open](https://img.shields.io/badge/Open-b4befe?style=flat-square&labelColor=313244) ![Danger](https://img.shields.io/badge/Danger-f38ba8?style=flat-square&labelColor=313244)
 
