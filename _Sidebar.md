@@ -5,6 +5,7 @@
 - [Torrents](Torrents)
 - [Automation & CLI](Automation-and-CLI)
 - [Shared Config](Shared-Config)
+- [XDG Directories](XDG-Directories)
 - [Troubleshooting](Troubleshooting)
 - [Theme Reference](Theme-Reference)
 - [Repository Docs](Repository-Docs)

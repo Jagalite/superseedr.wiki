@@ -28,6 +28,8 @@ This wiki mirrors the in-app help menu: same sections, same action colors, and t
 
 ## Start Here
 
+For the opt-in directory layout introduced in v1.0.16, see [XDG Directories](XDG-Directories).
+
 | Need | Page | Shortcut |
 | :--- | :--- | :--- |
 | Run Superseedr and learn the keyboard | [TUI Manual](TUI-Manual) | `superseedr`, then `m` |
