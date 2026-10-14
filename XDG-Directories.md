@@ -60,4 +60,3 @@ checked after resolving symlinks to prevent recursively copying into the source.
 Use the same layout for the running client and its CLI commands. Installed app
 and protocol-handler launches also need the environment option in their launch
 environment; a shell export does not configure a desktop launcher automatically.
-
